@@ -4,6 +4,17 @@
 import time
 import urllib.request
 import os
+
+# urllib's default "Python-urllib/3.x" user agent gets HTTP 403 from many
+# sites. Install one opener with a real user agent for every urlretrieve()
+# and urlopen() made after this module is imported.
+# Override with the PARTICLE_SEARCH_USER_AGENT environment variable.
+_user_agent = os.environ.get(
+    "PARTICLE_SEARCH_USER_AGENT",
+    "Mozilla/5.0 (compatible; ParticleSearch/1.0)")
+_opener = urllib.request.build_opener()
+_opener.addheaders = [("User-Agent", _user_agent)]
+urllib.request.install_opener(_opener)
 from lxml import etree
 from dateutil import parser as dateparser
 
