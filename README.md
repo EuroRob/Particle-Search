@@ -1,4 +1,18 @@
-# Open Semantic Search
+# Particle Search
+
+Particle Search is a maintained fork of [Open Semantic Search](https://opensemanticsearch.org):
+a search server with document processing (crawling, text extraction, OCR, named entity
+recognition) and search interfaces for full-text, faceted and knowledge-graph search.
+
+Upstream has been inactive since 2022. This fork keeps it running on current systems.
+See [FORK.md](FORK.md) for what was imported, from where, and the plan.
+Licensed under the [GNU GPL v3.0](LICENSE), like upstream.
+
+The upstream README follows unchanged. Its links point to the upstream project.
+
+---
+
+## Upstream README: Open Semantic Search
 https://opensemanticsearch.org
 
 Open Semantic Search is:
