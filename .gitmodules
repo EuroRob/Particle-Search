@@ -1,0 +1,9 @@
+[submodule "src/tika-python"]
+	path = src/tika-python
+	url = https://github.com/chrismattmann/tika-python.git
+[submodule "src/cytoscape.js"]
+	path = src/cytoscape.js
+	url = https://github.com/cytoscape/cytoscape.js.git
+[submodule "src/cytoscape.js-panzoom"]
+	path = src/cytoscape.js-panzoom
+	url = https://github.com/cytoscape/cytoscape.js-panzoom.git
