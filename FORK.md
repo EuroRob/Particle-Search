@@ -38,6 +38,10 @@ on 2026-11-20 like this:
 | `src/solr-relevance-ranking-analysis` | [opensemanticsearch/solr-relevance-ranking-analysis](https://github.com/opensemanticsearch/solr-relevance-ranking-analysis) | `b3fb3e72` | 2019-10-28 |
 | `src/solr-synonames` | [opensemanticsearch/solr-synonames](https://github.com/opensemanticsearch/solr-synonames) | `8e1de525` | 2020-10-04 |
 | `src/spacy-services.deb` | [opensemanticsearch/spacy-services.deb](https://github.com/opensemanticsearch/spacy-services.deb) | `d20e81a3` | 2021-12-25 |
+| `src/spacy-services.deb/src/spacy-services` | [opensemanticsearch/spacy-services](https://github.com/opensemanticsearch/spacy-services) (MIT, a fork of explosion/spacy-services) | `bfaa4fab` | 2022-10-09 |
+
+`src/spacy-services` was a submodule nested inside `spacy-services.deb`. It was
+imported later (2026-11-21) to carry a fix, the same way as the others.
 
 `src/open-semantic-entity-search-api` is 5 commits ahead of the commit the
 upstream main repository pinned (`8fceefc5`). All other paths match the pins.

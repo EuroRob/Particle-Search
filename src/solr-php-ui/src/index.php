@@ -893,7 +893,7 @@ if ($cfg['etl_status_warning']) {
 }
 
 // if magic quotes is enabled then stripslashes will be needed
-if (get_magic_quotes_gpc() == 1) {
+if (function_exists('get_magic_quotes_gpc') && get_magic_quotes_gpc() == 1) {  // removed in PHP 8
 	$query = stripslashes($query);
 }
 
