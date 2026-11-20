@@ -1,6 +1,3 @@
-[submodule "src/solr-php-ui"]
-	path = src/solr-php-ui
-	url = https://github.com/opensemanticsearch/solr-php-ui.git
 [submodule "src/open-semantic-etl"]
 	path = src/open-semantic-etl
 	url = https://github.com/opensemanticsearch/open-semantic-etl.git
