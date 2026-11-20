@@ -1,6 +1,3 @@
-[submodule "src/solr-ontology-tagger"]
-	path = src/solr-ontology-tagger
-	url = https://github.com/opensemanticsearch/solr-ontology-tagger.git
 [submodule "src/open-semantic-visual-graph-explorer"]
 	path = src/open-semantic-visual-graph-explorer
 	url = https://github.com/opensemanticsearch/open-semantic-visual-graph-explorer.git
