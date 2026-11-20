@@ -1,6 +1,3 @@
-[submodule "src/solr-relevance-ranking-analysis"]
-	path = src/solr-relevance-ranking-analysis
-	url = https://github.com/opensemanticsearch/solr-relevance-ranking-analysis.git
 [submodule "src/solr.deb"]
 	path = src/solr.deb
 	url = https://github.com/opensemanticsearch/solr.deb.git
