@@ -90,5 +90,10 @@ if __name__ == "__main__":
     import waitress
 
     app = hug.API(__name__)
-    app.http.add_middleware(CORSMiddleware(app))
+    class _CORSMiddleware(CORSMiddleware):
+        # falcon 2 passes req_succeeded; hug_middleware_cors predates it.
+        def process_response(self, request, response, resource, req_succeeded=True):
+            return super().process_response(request, response, resource)
+
+    app.http.add_middleware(_CORSMiddleware(app))
     waitress.serve(__hug_wsgi__, port=8080)
