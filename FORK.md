@@ -79,3 +79,22 @@ git log <import-commit>^2 -- src/opensemanticetl/etl_web.py
 3. Modernize the stack: Solr 7.7 to a supported Solr, Neo4j 3.5, Python
    dependencies.
 4. Fixes that also apply upstream are offered back as well.
+
+## Where it is going
+
+Steps 1 to 3 make the software solid. After that, Particle Search becomes the
+place where everything we collect gets indexed and connected: news, research
+feeds, RSS, files and web pages, each one a "particle". The ETL already does the
+gathering, text extraction and entity tagging. The next layers are:
+
+- **Aggregation:** many sources about the same event, person or topic linked
+  into one picture, not a list of separate hits.
+- **Enrichment with LLMs:** summaries, entities, relations and claims added to
+  each particle, kept apart from the original text and marked as generated.
+- **Projections:** looking ahead from what has been collected. Each projection
+  is stored with its date, its basis and what would prove it wrong, then
+  checked against what actually happened. Hits and misses are scored by code,
+  not by the model that made the projection. That track record is what makes
+  the projections worth trusting, or shows where they are not.
+
+These come in that order, each on top of a search base that already works.
