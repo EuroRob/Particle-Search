@@ -34,6 +34,10 @@ class Connector_RSS(Connector_Web):
         self.read_configfile('/etc/opensemanticsearch/etl')
         self.read_configfile('/etc/opensemanticsearch/etl-webadmin')
         self.read_configfile('/etc/opensemanticsearch/etl-custom')
+        # export_neo4j needs the facets; Connector_Web loads them but this
+        # override of read_configfiles() did not, so every RSS/sitemap document
+        # failed with KeyError 'facets' and never reached Neo4j.
+        self.read_configfile('/etc/opensemanticsearch/facets')
         self.read_configfile('/etc/opensemanticsearch/enhancer-ocr')
         self.read_configfile('/etc/opensemanticsearch/enhancer-rdf')
         self.read_configfile('/etc/opensemanticsearch/connector-web')
