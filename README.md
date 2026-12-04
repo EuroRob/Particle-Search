@@ -6,6 +6,12 @@ recognition) and search interfaces for full-text, faceted and knowledge-graph se
 
 Upstream has been inactive since 2022. This fork keeps it running on current systems.
 See [FORK.md](FORK.md) for what was imported, from where, and the plan.
+
+All credit for the design and the code this builds on goes to Markus Mandalka and the
+Open Semantic Search contributors. Their complete commit history is kept in this
+repository. Particle Search is not affiliated with or endorsed by the Open Semantic
+Search project. Fixes that also apply upstream are offered back there.
+
 Licensed under the [GNU GPL v3.0](LICENSE), like upstream.
 
 The upstream README follows unchanged. Its links point to the upstream project.
