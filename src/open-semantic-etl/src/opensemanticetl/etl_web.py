@@ -15,6 +15,17 @@ _user_agent = os.environ.get(
 _opener = urllib.request.build_opener()
 _opener.addheaders = [("User-Agent", _user_agent)]
 urllib.request.install_opener(_opener)
+
+
+# urlretrieve() refuses URLs with non-ASCII characters ("'ascii' codec can't encode"), e.g. the
+# German DW feed's dw.com/de/...-männer/... (3,456 articles lost in one week on production,
+# 2026-12-05). Percent-encode the URL for the download only; the document id stays the URL as
+# the feed gave it, and an already-encoded URL is left as it is.
+import urllib.parse
+
+
+def _ascii_url(uri):
+    return urllib.parse.quote(uri, safe=":/?#[]@!$&'()*+,;=%~")
 from lxml import etree
 from dateutil import parser as dateparser
 
@@ -164,7 +175,7 @@ class Connector_Web(Connector_File):
             if self.verbose:
                 print("Downloading {}".format(uri))
 
-            tempfilename, headers = urllib.request.urlretrieve(uri)
+            tempfilename, headers = urllib.request.urlretrieve(_ascii_url(uri))
 
             if self.verbose:
                 print("Download done")
