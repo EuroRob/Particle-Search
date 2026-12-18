@@ -2,6 +2,10 @@ site_name: Open Semantic Search
 site_url: https://opensemanticsearch.org
 repo_url: https://github.com/opensemanticsearch/open-semantic-search/
 
+# Particle Search: our own notes live in docs/internal and are not user documentation.
+exclude_docs: |
+  internal/
+
 nav:
     - 'About': 'README.md'
     - 'Usage':

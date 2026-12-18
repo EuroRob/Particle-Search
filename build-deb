@@ -86,6 +86,8 @@ cp -a src/open-semantic-search-apps/src/* ${BUILDDIR}/var/lib/opensemanticsearch
 
 mkdir -p ${BUILDDIR}/usr/share/doc/open-semantic-search
 cp -a docs ${BUILDDIR}/usr/share/doc/open-semantic-search/
+# Particle Search: internal notes are not shipped
+rm -rf ${BUILDDIR}/usr/share/doc/open-semantic-search/docs/internal
 cp mkdocs.yml ${BUILDDIR}/usr/share/doc/open-semantic-search/
 
 mkdocs build --config-file ${BUILDDIR}/usr/share/doc/open-semantic-search/mkdocs.yml
